@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Gym Membership Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Gym Membership Tracker</h1>
+  <form id="memberForm">
+    <input type="text" id="name" placeholder="Member Name" required />
+    <input type="date" id="startDate" required />
+    <input type="number" id="duration" placeholder="Duration (days)" required />
+    <button type="submit">Add Member</button>
+  </form>
+
+  <h2>Members</h2>
+  <table border="1" id="memberTable">
+    <thead>
+      <tr><th>Name</th><th>Start</th><th>End</th><th>Status</th><th>Actions</th></tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+
+  <script src="script.js"></script>
+</body>
+</html>
